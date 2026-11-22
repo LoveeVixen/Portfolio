@@ -91,6 +91,7 @@ var hlsl = new Label("HLSL", "#442fff");
 var oop = new Label("OOP", "#9d5b1e");
 var unity = new Label("Unity Engine", "#5d5f5f");
 var unreal = new Label("Unreal Engine", "#912a2a");
+var renoise = new Label("Renoise", "#e4842a");
 var levelDesign = new Label("Level Design", "#d30094");
 var research = new Label("Research", "#d36104");
 var scrum = new Label("SCRUM", "#7a0d4f");
@@ -279,16 +280,24 @@ aiForGames.subjects.push(new Subject(
 
 // Game Audio
 var gameAudio = new Project("Game Audio");
-gameAudio.media = "<img src='Images/aiforgames.png' alt='AI for Games' width='400'>";
+gameAudio.media = "<img src='Images/gameaudio.png' alt='Game Audio' width='400'>";
 gameAudio.labels.push(unreal);
 gameAudio.labels.push(ueBlueprint);
+gameAudio.labels.push(renoise);
 gameAudio.labels.push(github);
 
 gameAudio.subjects.push(new Subject(
     "Summary",
     [
-        "During the AI for Games course at university, our tutor taught us how we could implement different automation techniques into games.",
-        "For my project, I used perlin noise for a level generating system. To complement this, I also added NPCs that would navigate their way to the player.",
+        "At Univerity of Greenwich, the game audio module would teach us different methods for creating audio of all types. This was one of the few modules that involved doing work in other places rather than simply using computer software. At the end of the module, we made a reflective log to explain what we did in the process of making all of our audio files.",
+    ]
+));
+
+gameAudio.subjects.push(new Subject(
+    "Tascam Recordings",
+    [
+        "At one point during this module, we got to borrow the university's Tascam recorders and take them outside of campus. Using these Tascams, we'd record different environmental scenes.",
+        "To get a recording of a busy crowd, the university recommended going into the Greenwich market place that was nearby to the campus.",
     ]
 ));
 
@@ -298,10 +307,10 @@ gritCrystal.media = "<img src='Images/gritcrystal0.png' alt='Grit Crystal' width
 gritCrystal.labels.push(unity);
 gritCrystal.labels.push(cSharp);
 
-gameAudio.subjects.push(new Subject(
+gritCrystal.subjects.push(new Subject(
     "Summary",
     [
         "Grit Crystal is a racing game project I started a few months before starting my first year at University of Greenwich. I wanted to create a game with a low-poly look, as at the time I was inspired by the game 'Night of the Consumers', developed by Germfood.",
-        "I aimed for this game to be my first project to include online multiplayer, however I would learn after the importance of implementing online funcionality as early as possible rather than later down the line.",
+        "I initially aimed for this game to be my first project to include online multiplayer, however I would learn afterwards the importance of implementing online funcionality as early as possible rather than later down the line.",
     ]
 ));
