@@ -303,7 +303,7 @@ gameAudio.subjects.push(new Subject(
 
 // Grit Crystal
 var gritCrystal = new Project("Grit Crystal");
-gritCrystal.media = "<img src='Images/gritcrystal0.png' alt='Grit Crystal' width='400'>";
+gritCrystal.media = "<img src='Images/gritcrystal1.jpg' alt='Grit Crystal' width='400'>";
 gritCrystal.labels.push(unity);
 gritCrystal.labels.push(cSharp);
 
