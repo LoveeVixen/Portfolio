@@ -429,3 +429,43 @@ lazerEdge.subjects.push(new Subject(
         'This is a showcase video that shows versus multiplayer gameplay.',
     ]
 ));
+
+// Crown Rush
+var crownRush = new Project("Crown Rush");
+crownRush.year = "2021";
+crownRush.media = "<img src='Images/crownrush.png' alt='Crown Rush' width='400'>";
+crownRush.labels.push(unity);
+crownRush.labels.push(cSharp);
+
+crownRush.subjects.push(new Subject(
+    "Summary",
+    [
+        "Crown Rush is my first online multiplayer game I ever made. At the time, I wanted to get into making online multiplayer games more, and so I started this project for the purpose of learning how to do so.",
+        "I was a huge Razer fan during this time too, and so alongside learning to how make an online multiplayer game, I also wanted to use this project to figure out how to include Razer Chroma RGB animations to the Razer hardware I had.",
+    ]
+));
+
+crownRush.subjects.push(new Subject(
+    "Photon PUN2",
+    [
+        "To add online multiplayer, I chose to learn Photon PUN2. Player objects were instantiated using PhotonNetwork.Instantiate(), and would use transform views to synchronize their positions. RPC functions were used for clients to damage each other.",
+        "Because this was my first time making an online multiplayer game, I faced a few challenges. For example, there was supposed to be weapons on the ground that players could grab, but they were very buggy on other client's screens. Swords would be facing the opposite direction to what the welder was facing, or the weapon would appear in another player's hand, opposed to what another client would see. Nonetheless, this project was very valuable and I was very delighted to get the hang of making my first game I could play with others online."
+    ]
+));
+
+crownRush.subjects.push(new Subject(
+    "UnityNativeChromaSDK",
+    [
+        "To setup Razer Chroma RGB animations to this game, I installed the UnityNativeChromaSDK package to the Unity project. Razer devices would light up in different colors depending on what team the client was assigned to. A unique animation would also play whenever the client's player dies.",
+        "Razer Chroma animation files could be created with a tool in Unity, which would capture visuals on the screen. To create the death animation, a particle system was made with red particles. This would be recorded on the screen capture tool.",
+        "Other simple animations were created with an external tool provided by Razer, which would be imported into the Unity project.",
+    ]
+));
+
+crownRush.subjects.push(new Subject(
+    "Showcase Video",
+    [
+        '<iframe width="560" height="315" src="https://www.youtube.com/embed/JNBjHjIuhFU?si=T93GrAH3SCCyNiwv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>',
+        'This is a showcase video that shows the final build of the game, playable on Itch.io.',
+    ]
+));
