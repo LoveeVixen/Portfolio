@@ -24,6 +24,7 @@ class Project
     labels = [];
     media = "";
     subjects = [];
+    year = "";
 
     constructor(title)
     {
@@ -49,12 +50,14 @@ function DisplayProject(projectTitle)
 {
     project = FindProject(projectTitle);
     const header = document.getElementById("projectTitle");
+    const year = document.getElementById("projectYear");
     const media = document.getElementById("projectMedia");
     const labels = document.getElementById("projectLabels");
     const content = document.getElementById("projectContent");
 
     // Display found project.
     header.innerHTML = "</br>" + project.title;
+    year.innerHTML = project.year;
     media.innerHTML = "</br>" + project.media;
 
     // Display labels/keywords for project.
@@ -91,6 +94,7 @@ var hlsl = new Label("HLSL", "#442fff");
 var oop = new Label("OOP", "#9d5b1e");
 var unity = new Label("Unity Engine", "#5d5f5f");
 var unreal = new Label("Unreal Engine", "#912a2a");
+var blender = new Label("Blender", "#eb7e02");
 var renoise = new Label("Renoise", "#e4842a");
 var levelDesign = new Label("Level Design", "#d30094");
 var research = new Label("Research", "#d36104");
@@ -103,6 +107,7 @@ var github = new Label("GitHub", "#754ada");
 
 // Final year project
 var finalProject = new Project("Final Project");
+finalProject.year = "2024";
 finalProject.media = "<img src='Images/infinitecosmos.png' alt='Final project' width='400'>";
 finalProject.labels.push(unity);
 finalProject.labels.push(cSharp);
@@ -110,6 +115,7 @@ finalProject.labels.push(cSound);
 finalProject.labels.push(levelDesign);
 finalProject.labels.push(research);
 finalProject.labels.push(github);
+finalProject.labels.push(blender);
 
 finalProject.subjects.push(new Subject(
     "Summary",
@@ -151,6 +157,7 @@ finalProject.subjects.push(new Subject(
 
 // Brighton Love Match
 var brighton = new Project("Brighton Love Match");
+brighton.year = "2024";
 brighton.media = "<img src='Images/brightonlovematch.png' alt='Brighton Love Match' width='400'>";
 brighton.labels.push(unity);
 brighton.labels.push(cSharp);
@@ -164,8 +171,17 @@ brighton.subjects.push(new Subject(
     ]
 ));
 
+brighton.subjects.push(new Subject(
+    "GitHub",
+    [
+        "GitHub was used in collaboration with working on this project.",
+        "<a href='https://github.com/Mesdwe/BrightonLoveMatch'>Click here to see the GitHub repository used for this game jam submission.</a>",
+    ]
+));
+
 // Reverse Venom
 var reverseVenom = new Project("Reverse Venom");
+reverseVenom.year = "2024";
 reverseVenom.media = "<img src='Images/reversevenom.png' alt='Reverse Venom' width='400'>";
 reverseVenom.labels.push(js);
 reverseVenom.labels.push(html);
@@ -183,7 +199,7 @@ reverseVenom.subjects.push(new Subject(
 reverseVenom.subjects.push(new Subject(
     "Pseudo Code",
     [
-        "During the design phase, I took the time to do some small pseudo code to get an idea of what interactable objects the game would need, and what functionalities each object would have.",
+        "During the first day of the game jam, I took the time to do some small pseudo code to get an idea of what interactable objects the game would need, and what functionalities each object would have.",
         "This especially assisted me in the game's later software development considering the game was being made outside of a game engine.",
         "The only class that was left out of the final submission was the manager class idea.",
         "<img src='Images/reversevenom_pseudocode_0.jpg' alt='Design page 1' width='400'> <img src='Images/reversevenom_pseudocode_1.jpg' alt='Design page 2' width='400'>",
@@ -200,6 +216,7 @@ reverseVenom.subjects.push(new Subject(
 
 // Shader Programming
 var shaderProgramming = new Project("Shader Programming");
+shaderProgramming.year = "2024";
 shaderProgramming.media = "<img src='Images/shaderprogramming.png' alt='Shader Programming' width='400'>";
 shaderProgramming.labels.push(unreal);
 shaderProgramming.labels.push(ueBlueprint);
@@ -242,10 +259,12 @@ shaderProgramming.subjects.push(new Subject(
 
 // AI for Games
 var aiForGames = new Project("AI for Games");
+aiForGames.year = "2023";
 aiForGames.media = "<img src='Images/aiforgames.png' alt='AI for Games' width='400'>";
 aiForGames.labels.push(unity);
 aiForGames.labels.push(cSharp);
 aiForGames.labels.push(github);
+aiForGames.labels.push(blender);
 
 aiForGames.subjects.push(new Subject(
     "Summary",
@@ -280,6 +299,7 @@ aiForGames.subjects.push(new Subject(
 
 // Game Audio
 var gameAudio = new Project("Game Audio");
+gameAudio.year = "2024";
 gameAudio.media = "<img src='Images/gameaudio.png' alt='Game Audio' width='400'>";
 gameAudio.labels.push(unreal);
 gameAudio.labels.push(ueBlueprint);
@@ -301,16 +321,74 @@ gameAudio.subjects.push(new Subject(
     ]
 ));
 
+// Voltic Speed
+var volticSpeed = new Project("Voltic Speed");
+volticSpeed.year = "2022 - 2023";
+volticSpeed.media = "<img src='Images/volticspeed.png' alt='Voltic Speed' width='400'>";
+volticSpeed.labels.push(unity);
+volticSpeed.labels.push(cSharp);
+volticSpeed.labels.push(github);
+volticSpeed.labels.push(scrum);
+
+volticSpeed.subjects.push(new Subject(
+    "Summary",
+    [
+        "During the group project module at university, I joined a group of three other friends to come up with a game, which purpose was to promote electric vehicles. I had the role of programming in C# and UI design.",
+    ]
+));
+
+volticSpeed.subjects.push(new Subject(
+    "Demo Video",
+    [
+        '<iframe width="560" height="315" src="https://www.youtube.com/embed/yJ-zX1XOjBc?si=J7SvCsi3Rlk7rGUj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>',
+        'This video was made as part of a presentation our group did at the end of the module.',
+    ]
+));
+
+volticSpeed.subjects.push(new Subject(
+    "GitHub",
+    [
+        "<a href='https://github.com/CalHilDev/VolticSpeed'>Click here to see the GitHub repository used during study.</a>",
+    ]
+));
+
 // Grit Crystal
 var gritCrystal = new Project("Grit Crystal");
+gritCrystal.year = "2020";
 gritCrystal.media = "<img src='Images/gritcrystal1.jpg' alt='Grit Crystal' width='400'>";
 gritCrystal.labels.push(unity);
 gritCrystal.labels.push(cSharp);
+gritCrystal.labels.push(blender);
 
 gritCrystal.subjects.push(new Subject(
     "Summary",
     [
         "Grit Crystal is a racing game project I started a few months before starting my first year at University of Greenwich. I wanted to create a game with a low-poly look, as at the time I was inspired by the game 'Night of the Consumers', developed by Germfood.",
         "I initially aimed for this game to be my first project to include online multiplayer, however I would learn afterwards the importance of implementing online funcionality as early as possible rather than later down the line.",
+        "This game includes gamepad support and up to four players splitscreen multiplayer.",
+    ]
+));
+
+gritCrystal.subjects.push(new Subject(
+    "In-development Showcase Video",
+    [
+        '<iframe width="560" height="315" src="https://www.youtube.com/embed/4kAbrtstSzY?si=odhRtmUwl5W3W7DW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>',
+        'This showcase video was uploaded back when the game was still in development.',
+    ]
+));
+
+// Project LazerEdge
+var lazerEdge = new Project("Project LazerEdge");
+lazerEdge.year = "2024 - Present";
+lazerEdge.media = "<img src='Images/projectlazeredge.png' alt='Project LazerEdge' width='400'>";
+lazerEdge.labels.push(unity);
+lazerEdge.labels.push(cSharp);
+lazerEdge.labels.push(github);
+lazerEdge.labels.push(blender);
+
+lazerEdge.subjects.push(new Subject(
+    "Summary",
+    [
+        "",
     ]
 ));
