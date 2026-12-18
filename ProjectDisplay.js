@@ -181,7 +181,7 @@ brighton.subjects.push(new Subject(
 
 // Reverse Venom
 var reverseVenom = new Project("Reverse Venom");
-reverseVenom.year = "2024";
+reverseVenom.year = "2026";
 reverseVenom.media = "<img src='Images/reversevenom.png' alt='Reverse Venom' width='400'>";
 reverseVenom.labels.push(js);
 reverseVenom.labels.push(html);
@@ -352,6 +352,13 @@ volticSpeed.subjects.push(new Subject(
     ]
 ));
 
+volticSpeed.subjects.push(new Subject(
+    "Website",
+    [
+        "<a href='https://kirkhogden12.wixsite.com/voltic-speed'>Click here to see the promotional website made during development of this project.</a>",
+    ]
+));
+
 // Grit Crystal
 var gritCrystal = new Project("Grit Crystal");
 gritCrystal.year = "2020";
@@ -365,7 +372,7 @@ gritCrystal.subjects.push(new Subject(
     [
         "Grit Crystal is a racing game project I started a few months before starting my first year at University of Greenwich. I wanted to create a game with a low-poly look, as at the time I was inspired by the game 'Night of the Consumers', developed by Germfood.",
         "I initially aimed for this game to be my first project to include online multiplayer, however I would learn afterwards the importance of implementing online funcionality as early as possible rather than later down the line.",
-        "This game includes gamepad support and up to four players splitscreen multiplayer.",
+        "This game includes gamepad support and up to four players in splitscreen multiplayer. (I had a lot of fun playing this game with my university roommates when showing it to them!)",
     ]
 ));
 
@@ -389,6 +396,36 @@ lazerEdge.labels.push(blender);
 lazerEdge.subjects.push(new Subject(
     "Summary",
     [
-        "",
+        "Project LazerEdge is a top-down shooter, in which players think and work with unique tiles to reach their opponents in unexpected ways.",
+    ]
+));
+
+lazerEdge.subjects.push(new Subject(
+    "Multiplayer and Gamepad Support",
+    [
+        "The game uses Photon PUN2 for online multiplayer support. RPCs are used to instantiate projectile objects, telling other clients when a loot chest has been opened, or repositioning/synchronizing tile positions. OnPhotonSerializeView and transfrom views are used to synchronize values such as player health and entity locations.",
+        "Offline multiplayer and gamepad support is also featured. In local play, players can join by pressing ESC on keyboard or Start on gamepad.",
+    ]
+));
+
+lazerEdge.subjects.push(new Subject(
+    "NPC Pathfinding",
+    [
+        "Because the level is made up of tile gameobjects, a pathfinding system was made, based on Dijkstra's algorithm. A SetDestination() function is included in the CPU programming, in which the script uses the level's tile neighbors to scan around the level for a path. Once it finds a route that reaches the destination, it will return that path data and the CPU player will follow it.",
+    ]
+));
+
+lazerEdge.subjects.push(new Subject(
+    "Perlin Noise",
+    [
+        "Perlin noise is used during level generation, along with a seed value. In the level data, some tiles are affected by the seed in deciding whether it should be generated or ignored. This is often used to make sure loot chests are in different locations each session.",
+    ]
+));
+
+lazerEdge.subjects.push(new Subject(
+    "Multiplayer Showcase Video",
+    [
+        '<iframe width="560" height="315" src="https://www.youtube.com/embed/rHQBWasycJ4?si=yzg1SJOAivCjuFte" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>',
+        'This is a showcase video that shows versus multiplayer gameplay.',
     ]
 ));
